@@ -885,7 +885,7 @@ class FtpClient implements Countable
                 'size'        => $chunks[4],
                 'month'       => $chunks[5],
                 'day'         => $chunks[6],
-                'time'        => $chunks[7],
+                'year'        => $chunks[7],
                 'name'        => implode(' ', $nameSlices),
                 'type'        => $this->rawToType($chunks[0]),
             ];
